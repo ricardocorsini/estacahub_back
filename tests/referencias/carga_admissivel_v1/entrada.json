@@ -1,0 +1,47 @@
+{
+  "estaca": {
+    "nome": "E-01",
+    "tipo": "pre_moldada_cravada",
+    "diametroCm": 40,
+    "cotaArrasamento": 10,
+    "capacidadeEstruturalTf": 40,
+    "cargaPrevistaTf": 18,
+    "coordX": 0,
+    "coordY": 0
+  },
+  "sondagem": {
+    "nome": "SP-01",
+    "dadosCabecalho": {
+      "cotaBoca": 11,
+      "profundidadeFinal": 4
+    },
+    "leituras": [
+      {
+        "profundidade": 1,
+        "nspt": 2,
+        "solo": "Argila"
+      },
+      {
+        "profundidade": 2,
+        "nspt": 6,
+        "solo": "Argila"
+      },
+      {
+        "profundidade": 3,
+        "nspt": 12,
+        "solo": "Areia"
+      },
+      {
+        "profundidade": 4,
+        "nspt": 18,
+        "solo": "Areia"
+      }
+    ]
+  },
+  "opcoes": {
+    "desprezaUltimoMetroAtrito": false,
+    "aplicaRedutorPonta": false,
+    "tratamentoPonta": "calculado",
+    "limitaPontaPorAtrito": false
+  }
+}

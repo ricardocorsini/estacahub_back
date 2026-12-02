@@ -18,3 +18,5 @@ __pycache__
 .vscode
 
 *.log
+
+tests/referencias/carga_admissivel_v1/

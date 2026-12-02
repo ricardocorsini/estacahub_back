@@ -49,3 +49,6 @@ Documentação interativa: `http://localhost:8000/docs`.
 
 A rota de cálculo usa os cadastros de estacas e sondagens da obra e retorna as
 curvas de Décourt–Quaresma e Aoki–Velloso. [Contrato da API e critérios de cálculo](docs/carga-admissivel.md).
+
+O [caso-padrão interno](tests/referencias/carga_admissivel_v1/README.md) compara
+motor e API com memória manual, planilha e valores de referência em três cotas.
